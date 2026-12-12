@@ -1,4 +1,4 @@
-# StateChart
+# MPTree
 
 ## Installation
 
@@ -14,7 +14,7 @@ end
 
 ## Concepts
 
-<!--- StateChart moduledoc start -->
+<!--- MPTree moduledoc start -->
 
 ![base tree](assets/tree_base.svg)
 
@@ -56,5 +56,5 @@ until you hit a Left of 0 (meaning the root node).
   - `fetch_transition_path!/3`
   - `nodes/1`
 
-<!--- StateChart moduledoc end -->
+<!--- MPTree moduledoc end -->
 
